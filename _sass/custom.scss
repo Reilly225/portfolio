@@ -378,8 +378,6 @@ main {
   position: relative;
   left: 50%;
   transform: translateX(-50%);
-  aspect-ratio: 3 / 2;
-  object-fit: cover;
   border-radius: 4px;
   margin-bottom: $s-5;
 }
